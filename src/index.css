@@ -1,0 +1,228 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.side-nav{
+    width: 12vw;
+    min-width: 100px;
+    height: 100vh;
+    position: fixed;
+    background-color:orange;
+    color:#ffffff;
+    display: flex;
+    flex-direction: column;
+}
+.box{
+    background-image: url(img.jpg);
+    padding: 10px;
+    background-size: cover;
+
+}
+
+
+
+.logo{
+    width: 70%;
+    height: 75px;
+    margin: 20px
+
+    
+}
+.logout{
+    margin-left: 20%;
+    margin-top: 80%;
+    width: 50%;
+    background-color: rgb(220, 67, 6);
+    border: 5px;   
+    border-radius: 2px;
+    color: #ffffff;
+    cursor: pointer;
+    font-weight: 400;
+    
+}
+
+.nav-link:hover {
+    background-color: rgb(14, 84, 188);
+    cursor: pointer;
+}
+
+.nav-link{
+    text-decoration: none;
+    color:#ffffff;
+    display:block;
+    width: 90%;
+    justify-content: center;
+    align-items: center;
+    height: 40px;
+    margin-top: 30px;
+    text-align: center;
+    overflow-wrap:anywhere;
+    border-radius: 5px;
+}
+
+.students-list {
+    margin-left: 12vw;
+    width: 87vw;
+    display: flex;
+    flex-direction: column;
+}
+
+.students-report-list {
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+}
+
+.student-table{
+    width: 100%;
+    height:auto;
+    border-collapse: collapse;
+    font-size: 20px;
+    margin: 20px auto;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    margin-left: 5px;
+}
+
+.student-table thead{
+    font-weight:500;
+    text-transform: uppercase;
+    text-align: left;
+}
+
+.student-table thead tr{
+    background-color: blueviolet;
+    color: #ffffff;
+}
+
+.student-table thead tr th{
+    border: 2px solid black;
+}
+
+.student-table td{
+    color:rgb(74, 74, 74);
+    border:2px solid #000000;
+    max-width:300px;
+}
+
+.student-table tbody tr{
+    border-bottom: 1px solid #000000;
+    text-align: left;
+}
+
+.student-table tbody tr:last-of-type{
+    border-bottom: 2px solid #222;
+}
+
+.student-table tbody tr:hover td{
+    color: #000000;
+    background-color: rgb(199, 211, 240);
+    font-weight: 400;
+}
+
+.box {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.addform {
+    width: 600px;
+    min-height: 400px;
+    padding: 50px;
+}
+
+.formgroup {
+    min-height: 60px;
+    max-height: 200px;
+    margin-bottom: 10px;
+    position: relative;
+}
+
+.form-input{
+    margin: 10px;
+    width: 300px;
+    border-radius: 10px;
+    padding: 5px;
+    background-color: transparent;
+    color: #ffff;
+}
+
+.form-label{
+    color: #ffffff;
+    padding: 0 10px;
+    font-size: 15px;
+    width: 200px;
+}
+
+
+.bottom-box {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+
+.form-button {
+    display: block;
+    padding: 12px;
+    border: none;
+    background-color: rgb(57, 57, 254);
+    color: #ffffff;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+.btn {
+    margin-right: 0;
+    margin-top: 10px;
+    height: 40px;
+    border: aquamarine;
+    background-color: aquamarine;
+    font-weight: bold;
+    width: 10vw;
+    border-radius: 7px;
+}
+
+.para-input{
+    height: 80px;
+    resize:vertical;
+}
+
+.form-label-check{
+    display: block;
+    color: darkblue;
+    font-weight: 400;
+}
+
+.student-data-group {
+    display:flex;
+    flex-wrap: wrap;
+    background-color:rgb(145, 238, 145);
+    border-radius: 10px;
+    padding-top: 10px;
+    justify-content:space-between;
+    
+}
+
+.student-data-group p{
+    width: 30vw;
+    font-weight: 400;
+    font-size: medium;
+    color:rgb(32, 37, 45);
+    padding-left: 30px;
+}
+
+.table-button {
+    background-color: rgb(205, 251, 255);
+    width: 100px;
+    margin-left: 5px;
+    border-radius: 5px;
+    font-weight: 400;
+    color: rgb(3, 86, 36);
+}
+
+.table-button:hover{
+    background-color: rgb(127, 242, 252);
+}
